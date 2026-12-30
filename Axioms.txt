@@ -1,0 +1,1725 @@
+'SemanticD4Core.hilbert_ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.product_approximator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.axiom_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.circuit_size_from_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cnf_size_from_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.coherent_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.common_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.degree_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.degree_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.empty_support_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.empty_support_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.empty_support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.error_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.falsity_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.multiplication_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.multiplication_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.normal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.odd_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ordinary_cnf_pseudo_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pair_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.positive_rank_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.restricted_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.scaled_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.semantic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.simultaneous_approximants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.size_from_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.small_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.supp_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.support_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.top_le_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Xmon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF_on_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.normal_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.common_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.taut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.width_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lift_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.simulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.product_approximator_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.finite_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cycleAt_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cycle_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.E2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.density_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.R_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cutoff_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cutoff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.E3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.eventual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.typical_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.floor_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.score_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.exponent_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.exponent_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.score_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weight_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weight_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.harris_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.harris_decreasing_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.exp_neg_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.factor_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.rate_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.first_moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.eventually_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.expansion_whp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.unsat_and_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.typical_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.main_random_lcnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.threshold_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.random_3cnf_w2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.sets_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.countZ_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.variance_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.covariance_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pairs_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.count_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.incidence_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.small_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.choose_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.census_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.census_base_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.deficit_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.gamma_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.expansion_at_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.expansion_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.freq_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern_layer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.two_exp_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.prefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.monotone_prefix_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.risk_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.single_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.short_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.short_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.short_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.long_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.long_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.long_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.loss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.risk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.iid_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.iid_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.scope_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.uniform_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.draw_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.draw_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.panel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.fail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.single_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.first_moment_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.single_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.choose_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.fixed_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_top_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.admits_display' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.root_accounting_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.unsat_has_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weighted_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.half_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weighted_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weighted_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.E4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.variable_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.parent_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.links_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joined_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Likely.inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Likely.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Likely.to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.census_whp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.floor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.small_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.delta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.choose_tuning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.markov_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bdry_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.connected_witness_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.connected_harris' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.safe_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cnf_size_from_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.functional_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.functional_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.functional_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.dual_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.parity_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.lower_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.nots_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.functional_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.falsity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.smallRep.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.mon_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.match_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.point_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.small_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.dual_poly_degree_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.column_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk_factored_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.diff_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.eq_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rank_eq_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.cell_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.mask_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.mask_rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.eq_mask_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.lower_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.sub_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Sub.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Sub.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Separated.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.split_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.halve_size' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.refine_pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.initial_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.block_medians' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.eval_symbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.eval_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.run_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.run_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.index_early' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Program.index_late' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Program.factor_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.roabp_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.forward_of_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.localCut_of_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.table_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.ips_width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.finite_multiorder_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.power_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.eventual_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.random_placement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.CellOrZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Forward' depends on axioms: [Quot.sound]
+'MultiOrder.K' does not depend on any axioms
+'MultiOrder.LocalCut' depends on axioms: [Quot.sound]
+'MultiOrder.Mat' does not depend on any axioms
+'MultiOrder.Order' does not depend on any axioms
+'MultiOrder.Other' does not depend on any axioms
+'MultiOrder.PlacementBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pos' does not depend on any axioms
+'MultiOrder.Program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Respects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Selection' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Slots' depends on axioms: [propext]
+'MultiOrder.Word' does not depend on any axioms
+'MultiOrder.bad' depends on axioms: [propext, Quot.sound]
+'MultiOrder.boolAx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.embed' does not depend on any axioms
+'MultiOrder.eqBits' does not depend on any axioms
+'MultiOrder.eqMatrix' does not depend on any axioms
+'MultiOrder.evalTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.flip' does not depend on any axioms
+'MultiOrder.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.mix' does not depend on any axioms
+'MultiOrder.nots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.position' depends on axioms: [Quot.sound]
+'MultiOrder.rk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.smallRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.BoolFn' does not depend on any axioms
+'SemanticD4Core.Cube' does not depend on any axioms
+'SemanticD4Core.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.degLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.mulSubspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.H_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.H_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.active_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.basisCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.choices_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.choices_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.col_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.cover_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.frac_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.half_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.isolated_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.key' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.key_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.key_inj' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.key_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.layer_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.lose_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mem_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mem_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mon_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mul_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mul_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mul_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.numeric_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.one_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivot_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivot_li' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivot_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_le_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.ratio_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.IsIPS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.Uses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.prog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.BadPair' does not depend on any axioms
+'MultiOrder.Lift.Base' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Bin' does not depend on any axioms
+'MultiOrder.Lift.Data' depends on axioms: [propext]
+'MultiOrder.Lift.Dist' does not depend on any axioms
+'MultiOrder.Lift.Edge' does not depend on any axioms
+'MultiOrder.Lift.Exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Flag' does not depend on any axioms
+'MultiOrder.Lift.Grid' does not depend on any axioms
+'MultiOrder.Lift.Index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Input' does not depend on any axioms
+'MultiOrder.Lift.K₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.K₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Legal' does not depend on any axioms
+'MultiOrder.Lift.Letter' depends on axioms: [propext]
+'MultiOrder.Lift.Lit' does not depend on any axioms
+'MultiOrder.Lift.Local' does not depend on any axioms
+'MultiOrder.Lift.Net' does not depend on any axioms
+'MultiOrder.Lift.Node' does not depend on any axioms
+'MultiOrder.Lift.OnSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.PH' depends on axioms: [propext]
+'MultiOrder.Lift.Pattern' does not depend on any axioms
+'MultiOrder.Lift.Phys' does not depend on any axioms
+'MultiOrder.Lift.Pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Refuted' does not depend on any axioms
+'MultiOrder.Lift.Row' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire' does not depend on any axioms
+'MultiOrder.Lift.U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Width3' does not depend on any axioms
+'MultiOrder.Lift.active_injective' does not depend on any axioms
+'MultiOrder.Lift.addr' does not depend on any axioms
+'MultiOrder.Lift.all_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.assign' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.aux' does not depend on any axioms
+'MultiOrder.Lift.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.before_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.blockOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.blocks_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.blocks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.body' does not depend on any axioms
+'MultiOrder.Lift.bodyIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.body_index_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.bool_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.both' does not depend on any axioms
+'MultiOrder.Lift.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.clausePoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.convert_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.countM' does not depend on any axioms
+'MultiOrder.Lift.countP' does not depend on any axioms
+'MultiOrder.Lift.count_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.count_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.count_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.count_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.cross' does not depend on any axioms
+'MultiOrder.Lift.draw_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.empty_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.endRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.end_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.evalPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.eval_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.eval_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.eval_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.exact_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.exact_pinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.exclude' does not depend on any axioms
+'MultiOrder.Lift.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.fill' does not depend on any axioms
+'MultiOrder.Lift.fill_at' does not depend on any axioms
+'MultiOrder.Lift.finalVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.final_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.first' does not depend on any axioms
+'MultiOrder.Lift.flag' does not depend on any axioms
+'MultiOrder.Lift.hit2' does not depend on any axioms
+'MultiOrder.Lift.hits' does not depend on any axioms
+'MultiOrder.Lift.hits_cons' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.hits_nil' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.ind_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.ind_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.lastOr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.last_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.legal_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.live' does not depend on any axioms
+'MultiOrder.Lift.live_body' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.live_injective' does not depend on any axioms
+'MultiOrder.Lift.main_multiorder_roabp_ips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.neg' does not depend on any axioms
+'MultiOrder.Lift.neg_test' depends on axioms: [propext]
+'MultiOrder.Lift.nextRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.next_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.orRow' depends on axioms: [propext]
+'MultiOrder.Lift.or_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.order_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.outcome_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.owner' does not depend on any axioms
+'MultiOrder.Lift.owner_rep' depends on axioms: [propext]
+'MultiOrder.Lift.pairAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.pair_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.pair_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.pick_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.polyLit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.portRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.port_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.port_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.pos_test' depends on axioms: [propext]
+'MultiOrder.Lift.power_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.prev_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.printed_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.printed_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.renameRow' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.rename_hits' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.rep' depends on axioms: [propext]
+'MultiOrder.Lift.repRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.rep_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.respects_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.rowInputs' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.runOr' does not depend on any axioms
+'MultiOrder.Lift.run_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.run_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.same_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.sel' does not depend on any axioms
+'MultiOrder.Lift.size_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.slotsIn' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.slotsPer' depends on axioms: [propext]
+'MultiOrder.Lift.steps' does not depend on any axioms
+'MultiOrder.Lift.test' does not depend on any axioms
+'MultiOrder.Lift.test_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.trigger' does not depend on any axioms
+'MultiOrder.Lift.triggers_hold' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.tripRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.trip_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.triple' does not depend on any axioms
+'MultiOrder.Lift.unitFactor' depends on axioms: [propext]
+'MultiOrder.Lift.units_factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.var_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.virtual_and_physical_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Size' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.Sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool._sizeOf_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool._sizeOf_inst' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.blocks' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.casesOn' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.ctorIdx' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.noConfusion' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.noConfusionType' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.rec' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.recOn' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.slots' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Program._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.atLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.dst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.indices' depends on axioms: [Quot.sound]
+'MultiOrder.Program.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.src' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.symbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.bad.eq_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.boolAx.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.cell.congr_simp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.cell.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.dual.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.embed.eq_1' does not depend on any axioms
+'MultiOrder.eqBits.congr_simp' depends on axioms: [Quot.sound]
+'MultiOrder.eqBits.eq_1' does not depend on any axioms
+'MultiOrder.eqMatrix.congr_simp' depends on axioms: [Quot.sound]
+'MultiOrder.eqMatrix.eq_1' does not depend on any axioms
+'MultiOrder.evalTable.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.flip.eq_1' does not depend on any axioms
+'MultiOrder.functional._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.functional._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.mix.eq_1' does not depend on any axioms
+'MultiOrder.nots.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.point.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.position._proof_1' depends on axioms: [Quot.sound]
+'MultiOrder.rk._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.rk.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Blocks' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.CNF' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.CensusOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Clause' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Entails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.HeadOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.I_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.I_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.I_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Likely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.LocalExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Rcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Support' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.TopProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Vars' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.WidthLe' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Xdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.all_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.axiomsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.basis_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.boundary_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.boundary_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.boundary_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.budgetB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.censusBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.censusK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.chance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.clauseIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.clauseOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.countZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.coverOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cycleAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cycleTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.dbl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.deg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.deltaB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.earlierSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.errMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.expansion_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.exponentC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.extendMon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.extendMon_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.falsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.falsity_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.fractionX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.gen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.half_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joinInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lambdaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.levelSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.level_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lift_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lifted_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.localGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.longCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.meanZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_bdry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_neigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mixEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.moment2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mon_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mul_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.neigh_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.onVars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.on_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.on_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.one_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ordKey' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.ord_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.ord_inj' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.ord_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pc_multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.project_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.project_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.project_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.rateR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.red_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.red_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.red_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.reduce_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.remSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.restrictR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.riskAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.safeLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.satFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.scaled_entails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.shortCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.sparseFootprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.squareBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.supp_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.supp_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.supp_small_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.topCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.witness_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.zeros_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.H.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.mon.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.mulSubspace._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.mulSubspace._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.choices.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.col.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.layer.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mon_mul._simp_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.mul_comp._simp_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.pivots.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_sum._simp_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_sum._simp_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4Core.0.SemanticD4Core.rank_sum._simp_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.MultiOrder.Bridge.0.MultiOrder.power_lower._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Bridge.0.MultiOrder.power_lower._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Bridge.0.MultiOrder.power_lower._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Dual.0.MultiOrder.lower_parity._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Dual.0.MultiOrder.lower_parity._simp_1_3' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Dual.0.MultiOrder.small_restriction._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.block_medians._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.lower_median._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.lower_median._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.lower_median._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.lower_median._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Rank.0.MultiOrder.mask_rank_upper._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.lower_binom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Normal.0.SemanticD4Core.D4.finite_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiOrder.Certificate.coeff.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Certificate.total.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.Cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.F' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.Gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.PI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.PV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.Single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base._sizeOf_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base._sizeOf_inst' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.addresses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.built' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.casesOn' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.cnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.compute_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.ctorIdx' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.decode_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.differs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.disagrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.exact_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.finalGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.final_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.final_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.final_pat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.gate_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.key_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.mk' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.noConfusion' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.noConfusionType' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.node_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.ordinary' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.pat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.pat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.physical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.physical_vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.positive' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.q_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.rec' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.recOn' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.refBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.slotOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.slot_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.slots_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.steps_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.steps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.unit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.units_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.units_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.valid_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.values_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.values_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.virtual_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.width' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.word' depends on axioms: [propext]
+'MultiOrder.Lift.Exact.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.K₁._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.K₂._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.Legal.block' does not depend on any axioms
+'MultiOrder.Lift.Legal.casesOn' does not depend on any axioms
+'MultiOrder.Lift.Legal.inj' does not depend on any axioms
+'MultiOrder.Lift.Legal.mk' does not depend on any axioms
+'MultiOrder.Lift.Legal.rec' does not depend on any axioms
+'MultiOrder.Lift.Legal.recOn' does not depend on any axioms
+'MultiOrder.Lift.Net.Good' does not depend on any axioms
+'MultiOrder.Lift.Net._sizeOf_1' does not depend on any axioms
+'MultiOrder.Lift.Net._sizeOf_inst' does not depend on any axioms
+'MultiOrder.Lift.Net.arg' does not depend on any axioms
+'MultiOrder.Lift.Net.casesOn' does not depend on any axioms
+'MultiOrder.Lift.Net.computes' does not depend on any axioms
+'MultiOrder.Lift.Net.ctorIdx' does not depend on any axioms
+'MultiOrder.Lift.Net.ends' does not depend on any axioms
+'MultiOrder.Lift.Net.extend' depends on axioms: [propext]
+'MultiOrder.Lift.Net.extend_local' depends on axioms: [propext]
+'MultiOrder.Lift.Net.miss' does not depend on any axioms
+'MultiOrder.Lift.Net.mk' does not depend on any axioms
+'MultiOrder.Lift.Net.noConfusion' does not depend on any axioms
+'MultiOrder.Lift.Net.noConfusionType' does not depend on any axioms
+'MultiOrder.Lift.Net.noncross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Net.rec' does not depend on any axioms
+'MultiOrder.Lift.Net.recOn' does not depend on any axioms
+'MultiOrder.Lift.Net.side' does not depend on any axioms
+'MultiOrder.Lift.Net.simple' depends on axioms: [propext]
+'MultiOrder.Lift.Net.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Net.tag' does not depend on any axioms
+'MultiOrder.Lift.Net.target' depends on axioms: [propext]
+'MultiOrder.Lift.Net.triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Net.wire' depends on axioms: [propext]
+'MultiOrder.Lift.Outcome._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.Outcome._proof_2' depends on axioms: [propext]
+'MultiOrder.Lift.Outcome._proof_3' depends on axioms: [propext]
+'MultiOrder.Lift.Outcome._proof_4' depends on axioms: [propext]
+'MultiOrder.Lift.SimpleWire.casesOn' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.distinct' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.mk' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.rec' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.recOn' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.unique' does not depend on any axioms
+'MultiOrder.Lift.assign.congr_simp' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.assign.match_1' does not depend on any axioms
+'MultiOrder.Lift.assign.match_3' does not depend on any axioms
+'MultiOrder.Lift.before._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.before._proof_3' depends on axioms: [propext]
+'MultiOrder.Lift.bits._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.body.eq_1' does not depend on any axioms
+'MultiOrder.Lift.bodyIndex.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.both.eq_1' does not depend on any axioms
+'MultiOrder.Lift.budget._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.clausePoly.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.countM.eq_1' does not depend on any axioms
+'MultiOrder.Lift.countP.eq_1' does not depend on any axioms
+'MultiOrder.Lift.cross._proof_1' does not depend on any axioms
+'MultiOrder.Lift.endRow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.evalPin.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.exclude.match_1' does not depend on any axioms
+'MultiOrder.Lift.finalVar._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.hit2.eq_1' does not depend on any axioms
+'MultiOrder.Lift.hits.eq_1' does not depend on any axioms
+'MultiOrder.Lift.hits_cons._simp_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.hits_nil._simp_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.ind.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.lastOr._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.lastOr.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.live._proof_1' does not depend on any axioms
+'MultiOrder.Lift.live.congr_simp' does not depend on any axioms
+'MultiOrder.Lift.neg.eq_1' does not depend on any axioms
+'MultiOrder.Lift.neg_test._simp_1' depends on axioms: [propext]
+'MultiOrder.Lift.nextRow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.orRow._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.orRow.eq_1' depends on axioms: [propext]
+'MultiOrder.Lift.owner.eq_1' does not depend on any axioms
+'MultiOrder.Lift.owner.eq_2' does not depend on any axioms
+'MultiOrder.Lift.owner.match_1' does not depend on any axioms
+'MultiOrder.Lift.pairAt._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_11' does not depend on any axioms
+'MultiOrder.Lift.physical.match_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_5' does not depend on any axioms
+'MultiOrder.Lift.physical.match_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.polyLit.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.portRow._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.portRow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.pos_test._simp_1' depends on axioms: [propext]
+'MultiOrder.Lift.prev._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.prev._proof_3' depends on axioms: [propext]
+'MultiOrder.Lift.prev.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.printed.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.renameRow.eq_1' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.rep._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.rep.match_1' does not depend on any axioms
+'MultiOrder.Lift.repRow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.rowInputs.eq_1' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.runOr.eq_1' does not depend on any axioms
+'MultiOrder.Lift.slotsIn._proof_1' depends on axioms: [Quot.sound]
+'MultiOrder.Lift.slotsPer.eq_1' depends on axioms: [propext]
+'MultiOrder.Lift.test.eq_1' does not depend on any axioms
+'MultiOrder.Lift.test_neg._simp_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.trigger.eq_1' does not depend on any axioms
+'MultiOrder.Lift.tripRow.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Pool.Size.eq_1' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk._flat_ctor' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk.inj' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk.injEq' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk.noConfusion' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Pool.mk.sizeOf_spec' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Program.atLayer.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.run.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.symbolic.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Program.table.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.brecOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Clause._sizeOf_1' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause._sizeOf_inst' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.casesOn' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.ctorIdx' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.mk' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.noConfusion' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.noConfusionType' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.rec' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.recOn' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.sign' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.taut' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.vars' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.D._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.Derives.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.brecOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.c_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.s_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.I._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Joined.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Large._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.Links.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.NF.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.finalLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting._sizeOf_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting._sizeOf_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.ctorIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.noConfusionType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.frac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.recOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.X.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.avg.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bern.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.bound._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.bound._proof_2' depends on axioms: [propext]
+'SemanticD4Core.D4.boundary.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.censusK._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.chance.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.clauseIdeal.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.clauseOf.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.countZ.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.covariance.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.cutoff._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.deltaB.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.errMap._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.errMap.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.extendMon._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.extendMon._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.falsity.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.formula.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.fractionX._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.ind.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.joinInd.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lambdaN._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.lambdaN._proof_2' depends on axioms: [propext]
+'SemanticD4Core.D4.levelSet.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.lit.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.loss._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.loss._proof_2' depends on axioms: [propext]
+'SemanticD4Core.D4.mass.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.meanZ.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mem_sets._simp_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mix.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.mixEquiv._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.neighbors.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pin.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.products.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.pull._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.rateR._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.rateR._proof_2' depends on axioms: [propext]
+'SemanticD4Core.D4.restrictR._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.restrictR._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.restricted_rank_bound._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.safeLevel.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.satFactor._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.score._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.score._proof_2' depends on axioms: [propext]
+'SemanticD4Core.D4.sets.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.shortCoeff._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.size_from_rank._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.squareBasis._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.squareBasis._proof_2' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.threshold._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.threshold.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weight.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.weighted._proof_1' depends on axioms: [propext]
+'SemanticD4Core.D4.zeros._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.zeros._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.count_bounds._proof_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Dual.0.MultiOrder.smallRep.degree._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.blocks_complete._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.pair_cases._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.pair_cases._proof_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.pair_cases._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.placement._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Main.0.MultiOrder.Lift.all_lists._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Median.0.MultiOrder.Pool.halve_size._simp_1_1' does not depend on any axioms
+'_private.MultiOrder.Physical.0.MultiOrder.Lift.before._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Physical.0.MultiOrder.Lift.families._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Physical.0.MultiOrder.Lift.families._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Physical.0.MultiOrder.Lift.finalVar._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.exact_pinning._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.exact_pinning._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.exact_pinning._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.live_body._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.live_body._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.live_body._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.port_hits._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.port_hits._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.port_hits._simp_1_3' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.rename_hits._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.rep_hits._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.rep_hits._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.rep_hits._simp_1_3' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.triggers_hold._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.triggers_hold._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.triggers_hold._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Pinning.0.MultiOrder.Lift.triggers_hold._simp_1_4' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.end_spec._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.end_spec._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.end_spec._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.end_spec.match_1_4' depends on axioms: [Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.end_spec.match_1_6' does not depend on any axioms
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.next_spec._simp_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.physical_sound._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.physical_sound._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Sound.0.MultiOrder.Lift.physical_sound._simp_1_3' depends on axioms: [propext, Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.hits_cons._simp_1_2' depends on axioms: [propext]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.hits_cons._simp_1_3' depends on axioms: [propext]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.lastOr._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.last_run._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.last_run._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.prev._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.prev_run._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.prev_run._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.run_rule._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.run_rule._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Syntax.0.MultiOrder.Lift.run_unique._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.mon_mul._simp_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.pc_multiply._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.pc_multiply._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.positive_rank_soundness._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.simulate._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Algebra.0.SemanticD4Core.D4.simulate._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_3' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_5' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_6' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_const._simp_1_8' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_mul._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_3' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_5' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_6' depends on axioms: [propext]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Average.0.SemanticD4Core.D4.avg_refresh._simp_1_8' depends on axioms: [propext]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.E2._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.R_ge._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.cycle_mean._proof_1_9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Counts.0.SemanticD4Core.D4.density_one._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hle._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hle._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.Hle._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.error_estimate._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.lower_binom._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.lower_binom._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.lower_binom._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Estimate.0.SemanticD4Core.D4.lower_binom._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Expansion.0.SemanticD4Core.D4.cnf_size_from_safe._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Expansion.0.SemanticD4Core.D4.cnf_size_from_safe._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Expansion.0.SemanticD4Core.D4.ordinary_cnf_pseudo_reduction._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_1' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_3' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_5' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.floor_ratio._simp_1_7' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_1' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_3' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_5' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.score_ratio._simp_1_7' depends on axioms: [propext]
+'_private.SemanticD4.Growth.0.SemanticD4Core.D4.typical_score._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Harris.0.SemanticD4Core.D4.harris_decreasing_prod._simp_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Harris.0.SemanticD4Core.D4.weight_pair._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Harris.0.SemanticD4Core.D4.weight_pair._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Limit.0.SemanticD4Core.D4.factor_range._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Main.0.SemanticD4Core.D4.typical_large._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.count_failure._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.mean_bound._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.mean_bound._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.pairs_estimate._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.variance_sum._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Moments.0.SemanticD4Core.D4.variance_sum._simp_1_2' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.census_estimate._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.census_estimate._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.choose_exp._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.choose_exp._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.deficit_estimate._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_at_size._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_failure_bound._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.expansion_failure_bound._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.gamma_range._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.incidence_count._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Neighborhood.0.SemanticD4Core.D4.incidence_count._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Prefix.0.SemanticD4Core.D4.bern_layer_le._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.common_multiplier._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.common_multiplier._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.kernel_bound._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.restricted_rank_bound._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.restricted_rank_bound._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.simultaneous_approximants._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.simultaneous_approximants._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.size_from_rank._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Rank.0.SemanticD4Core.D4.size_from_rank._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.long_exponent._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.long_exponent._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.long_exponent._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.long_exponent._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.long_exponent._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_3' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_5' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_6' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_7' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.risk_bound._simp_1_9' depends on axioms: [propext]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.short_boundary._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.short_boundary._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.short_boundary._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Risk.0.SemanticD4Core.D4.short_sum._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.chance_union._simp_1_1' depends on axioms: [propext, Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.choose_ratio_le._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.choose_ratio_le._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.choose_ratio_le._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.choose_ratio_le._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.single_inside._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Sampling.0.SemanticD4Core.D4.single_sat._simp_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Semantics.0.SemanticD4Core.D4.unsat_has_refutation._proof_1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.boundary_singleton._simp_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.expansion_all._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.small_supports._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.supp_size._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.supp_small_raw._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Supports.0.SemanticD4Core.D4.support_absorption._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Tail.0.SemanticD4Core.D4.E4._proof_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SemanticD4.Tail.0.SemanticD4Core.D4.weighted_split._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Tail.0.SemanticD4Core.D4.weighted_split._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Tail.0.SemanticD4Core.D4.weighted_split._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.joined_parent._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.joined_vars._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.links_bound._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.links_bound._simp_1_2' depends on axioms: [propext]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.links_bound._simp_1_4' depends on axioms: [propext]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.variable_hit._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Trees.0.SemanticD4Core.D4.variable_hit._simp_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Typical.0.SemanticD4Core.D4.census_whp._simp_1_1' depends on axioms: [propext]
+'_private.SemanticD4.Typical.0.SemanticD4Core.D4.choose_tuning._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Typical.0.SemanticD4Core.D4.markov_gap._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.SemanticD4.Witness.0.SemanticD4Core.D4.cnf_size_from_risk._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MultiOrder.Lift.Base.B.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.L.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.R.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.V.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.addresses._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.arg.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.built.match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.data.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.decode.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.finalGate._proof_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.g.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.key.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.mask.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.mk._flat_ctor' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.mk.inj' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.mk.injEq' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.mk.noConfusion' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.mk.sizeOf_spec' depends on axioms: [propext, Quot.sound]
+'MultiOrder.Lift.Base.net.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.output.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.pat.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.q.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.refBits.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.slotOrder._proof_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.source.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.units.eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.Base.word.eq_1' depends on axioms: [propext]
+'MultiOrder.Lift.Legal.mk._flat_ctor' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.casesOn' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.diff' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.fresh' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.localArg' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.localEnd' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.mk' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.privateEnd' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.rec' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.recOn' does not depend on any axioms
+'MultiOrder.Lift.Net.extend.match_1' does not depend on any axioms
+'MultiOrder.Lift.Net.mk._flat_ctor' does not depend on any axioms
+'MultiOrder.Lift.Net.mk.inj' does not depend on any axioms
+'MultiOrder.Lift.Net.mk.injEq' depends on axioms: [propext]
+'MultiOrder.Lift.Net.mk.noConfusion' does not depend on any axioms
+'MultiOrder.Lift.Net.mk.sizeOf_spec' does not depend on any axioms
+'MultiOrder.Lift.Net.target._proof_1' depends on axioms: [propext]
+'MultiOrder.Lift.Net.wire.eq_1' depends on axioms: [propext]
+'MultiOrder.Lift.Net.wire.eq_2' depends on axioms: [propext]
+'MultiOrder.Lift.Net.wire.eq_3' depends on axioms: [propext]
+'MultiOrder.Lift.Net.wire.match_1' does not depend on any axioms
+'MultiOrder.Lift.SimpleWire.mk._flat_ctor' does not depend on any axioms
+'MultiOrder.Lift.owner.match_1.congr_eq_1' does not depend on any axioms
+'MultiOrder.Lift.owner.match_1.congr_eq_2' does not depend on any axioms
+'MultiOrder.Lift.physical.match_1.congr_eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_11.congr_eq_1' does not depend on any axioms
+'MultiOrder.Lift.physical.match_3.congr_eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_5.congr_eq_1' does not depend on any axioms
+'MultiOrder.Lift.physical.match_7.congr_eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiOrder.Lift.physical.match_9.congr_eq_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.below.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.below.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.below.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Arbor.below.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Clause.mk._flat_ctor' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.mk.inj' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.mk.injEq' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.mk.noConfusion' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Clause.mk.sizeOf_spec' depends on axioms: [propext, Quot.sound]
+'SemanticD4Core.D4.Derives.below.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.casesOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Derives.below.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Expands.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.IsPseudoReduction.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Refutation.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk.noConfusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.RootAccounting.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemanticD4Core.D4.Tuning.mk._flat_ctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.MultiOrder.Cells.0.MultiOrder.Lift.Base.steps_eq._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Cells.0.MultiOrder.Lift.Base.steps_pos._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Circuit.0.MultiOrder.Lift.Base.finalGate._proof_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Circuit.0.MultiOrder.Lift.Base.final_pat._simp_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Circuit.0.MultiOrder.Lift.Base.good._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Counts.0.MultiOrder.Lift.Base.scale._proof_1_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.owner.match_1.eq_1' does not depend on any axioms
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.owner.match_1.eq_2' does not depend on any axioms
+'_private.MultiOrder.Layout.0.MultiOrder.Lift.owner.match_1.splitter' does not depend on any axioms
+'MultiOrder.Lift.Net.Good.mk._flat_ctor' does not depend on any axioms
+'MultiOrder.Lift.Net.wire.match_1.congr_eq_1' does not depend on any axioms
+'MultiOrder.Lift.Net.wire.match_1.congr_eq_2' does not depend on any axioms
+'MultiOrder.Lift.Net.wire.match_1.congr_eq_3' does not depend on any axioms
+'_private.MultiOrder.Virtual.0.MultiOrder.Lift.Net.wire.match_1.eq_1' does not depend on any axioms
+'_private.MultiOrder.Virtual.0.MultiOrder.Lift.Net.wire.match_1.eq_2' does not depend on any axioms
+'_private.MultiOrder.Virtual.0.MultiOrder.Lift.Net.wire.match_1.eq_3' does not depend on any axioms
+'_private.MultiOrder.Virtual.0.MultiOrder.Lift.Net.wire.match_1.splitter' does not depend on any axioms

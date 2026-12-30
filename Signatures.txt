@@ -1,0 +1,328 @@
+MultiOrder.Lift.virtual_and_physical_lift {n m b : ℕ} (v : Base n m b) (T : ℕ) (hn : 0 < n) :
+  Fintype.card v.Gate = v.g ∧
+    Fintype.card (Node v.Single v.Gate) = v.V ∧
+      Fintype.card (v.Single ⊕ v.Gate) = v.units ∧
+        Fintype.card (Edge v.Gate v.Cell) = v.R ∧
+          Fintype.card (v.PV T) = v.M T ∧
+            Fintype.card (v.PI T) = v.P T ∧
+              Width3 (v.cnf T hn) ∧
+                (Unsat v.F → Refuted (v.cnf T hn)) ∧
+                  (∀ (p : Node v.Single v.Gate → Slots v.units T), Legal p → Function.Injective (first p v.net.wire)) ∧
+                    Exact (v.slot T) (v.cnf T hn) v.mask ∧ Realizes (Letter b) v.F (v.slot T) (clausePoly ∘ v.cnf T hn)
+MultiOrder.Lift.main_multiorder_roabp_ips (C α : ℝ) (hC : 0 < C) (hα : Real.log 2 / Real.log (8 / 7) < α) :
+  ∃ (b : ℕ),
+    1 ≤ b ∧
+      ∃ (c : ℝ) (k₁ : ℝ) (k₂ : ℝ) (c' : ℝ),
+        0 < c ∧
+          0 < k₁ ∧
+            0 < k₂ ∧
+              0 < c' ∧
+                Filter.Tendsto
+                  (fun (n : ℕ) => chance fun (z : Panel n ⌊α * ↑n⌋₊ 3) => Outcome (formula z) C b c k₁ k₂ c')
+                  Filter.atTop (nhds 1)
+def MultiOrder.Lift.Outcome : {n m : ℕ} → CNF n m → ℝ → ℕ → ℝ → ℝ → ℝ → ℝ → Prop :=
+fun {n m : ℕ} (F : CNF n m) (C : ℝ) (b : ℕ) (c k₁ k₂ c' : ℝ) =>
+  Unsat F ∧
+    ∃ (v : Base n m b) (hn : 0 < n),
+      v.F = F ∧
+        have T : ℕ := budget C b n;
+        let M : ℕ := v.M T;
+        let P : ℕ := v.P T;
+        have f : Fin (v.P T) → Row (Fin (v.M T)) := v.cnf T hn;
+        Width3 f ∧
+          Refuted f ∧
+            ↑n ^ (4 * C + 2) / 16 ≤ ↑M ∧
+              ↑M ≤ k₁ * ↑n ^ (4 * C + 2) ∧
+                ↑P ≤ k₂ * ↑n ^ (4 * C + 3) ∧
+                  ∀ (orders : List (Order M)),
+                    orders.length ≤ T →
+                      ∀ (p : Certificate M (Fin P)),
+                        p.Uses orders.toFinset →
+                          p.IsIPS (clausePoly ∘ f) →
+                            2 ^ (c' * ↑M ^ (1 / (4 * C + 2))) ≤ 2 ^ (c * ↑n) ∧ 2 ^ (c * ↑n) ≤ ↑p.total
+def MultiOrder.Lift.budget : ℝ → ℕ → ℕ → ℕ :=
+fun (C : ℝ) (b n : ℕ) => ⌊C * Real.logb 2 (2 * ↑b * ↑n)⌋₊
+structure MultiOrder.Lift.Base (n m b : ℕ) : Type
+number of parameters: 3
+fields:
+  MultiOrder.Lift.Base.F : CNF n m
+  MultiOrder.Lift.Base.width : ∀ (i : Fin m), Finset.card (self.F i).vars = 3
+  MultiOrder.Lift.Base.ordinary : ∀ (i : Fin m), (self.F i).taut = false
+  MultiOrder.Lift.Base.positive : 1 ≤ b
+constructor:
+  MultiOrder.Lift.Base.mk {n m b : ℕ} (F : CNF n m) (width : ∀ (i : Fin m), Finset.card (F i).vars = 3)
+    (ordinary : ∀ (i : Fin m), (F i).taut = false) (positive : 1 ≤ b) : Base n m b
+def MultiOrder.Lift.Base.cnf : {n m b : ℕ} → (v : Base n m b) → (T : ℕ) → 0 < n → Fin (v.P T) → Row (Fin (v.M T)) :=
+fun {n m b : ℕ} (v : Base n m b) (T : ℕ) (hn : 0 < n) => printed (v.slotOrder T hn) v.net.wire (v.vars T) (v.rows T)
+def MultiOrder.Lift.Width3 : {M P : ℕ} → (Fin P → Row (Fin M)) → Prop :=
+fun {M P : ℕ} (f : Fin P → Row (Fin M)) => ∀ (i : Fin P), List.length (f i) ≤ 3
+def MultiOrder.Lift.Refuted : {M P : ℕ} → (Fin P → Row (Fin M)) → Prop :=
+fun {M P : ℕ} (f : Fin P → Row (Fin M)) => ¬∃ (x : Fin M → Prop), ∀ (i : Fin P), hits x (f i)
+@[reducible] def MultiOrder.Lift.Row : Type → Type :=
+fun (Z : Type) => List (Lit Z)
+@[reducible] def MultiOrder.Lift.Lit : Type → Type :=
+fun (Z : Type) => Z × Bool
+def MultiOrder.Lift.hits : {Z : Type} → (Z → Prop) → Row Z → Prop :=
+fun {Z : Type} (x : Z → Prop) (c : Row Z) => ∃ l ∈ c, test x l
+def MultiOrder.Lift.test : {Z : Type} → (Z → Prop) → Lit Z → Prop :=
+fun {Z : Type} (x : Z → Prop) (l : Lit Z) => if l.2 = true then x l.1 else ¬x l.1
+def MultiOrder.Lift.polyLit : {M : ℕ} → Lit (Fin M) → Poly M :=
+fun {M : ℕ} (l : Lit (Fin M)) => if l.2 = true then 1 + MvPolynomial.X l.1 else MvPolynomial.X l.1
+def MultiOrder.Lift.clausePoly : {M : ℕ} → Row (Fin M) → Poly M :=
+fun {M : ℕ} (c : Row (Fin M)) => (List.map polyLit c).prod
+@[reducible] def MultiOrder.K : Type :=
+ZMod 2
+@[reducible] def MultiOrder.Order : ℕ → Type :=
+fun (M : ℕ) => Equiv.Perm (Fin M)
+@[reducible] def MultiOrder.Poly : ℕ → Type :=
+fun (M : ℕ) => MvPolynomial (Fin M) K
+@[reducible] def MultiOrder.Mat : ℕ → Type → Type :=
+fun (w : ℕ) (R : Type) => Matrix (Fin w) (Fin w) R
+structure MultiOrder.Program (M w : ℕ) : Type
+number of parameters: 2
+fields:
+  MultiOrder.Program.pos : Order M
+  MultiOrder.Program.layer : Fin M → Mat w (Polynomial K)
+  MultiOrder.Program.left : Mat w K
+  MultiOrder.Program.right : Mat w K
+  MultiOrder.Program.src : Fin w
+  MultiOrder.Program.dst : Fin w
+constructor:
+  MultiOrder.Program.mk {M w : ℕ} (pos : Order M) (layer : Fin M → Mat w (Polynomial K)) (left right : Mat w K)
+    (src dst : Fin w) : Program M w
+def MultiOrder.Program.indices : {M : ℕ} → Order M → List (Fin M) :=
+fun {M : ℕ} (π : Order M) => List.ofFn fun (i : Fin M) => (Equiv.symm π) i
+def MultiOrder.Program.symbolic : {M w : ℕ} → Program M w → Fin M → Mat w (Poly M) :=
+fun {M w : ℕ} (p : Program M w) (i : Fin M) =>
+  Matrix.map (p.layer i) (Polynomial.eval₂ MvPolynomial.C (MvPolynomial.X i))
+def MultiOrder.Program.poly : {M w : ℕ} → Program M w → Poly M :=
+fun {M w : ℕ} (p : Program M w) =>
+  (Matrix.map p.left ⇑MvPolynomial.C * (List.map p.symbolic (Program.indices p.pos)).prod *
+      Matrix.map p.right ⇑MvPolynomial.C)
+    p.src p.dst
+structure MultiOrder.Certificate (M : ℕ) (E : Type) : Type
+number of parameters: 2
+fields:
+  MultiOrder.Certificate.count : E → ℕ
+  MultiOrder.Certificate.width : (e : E) → Fin (self.count e) → ℕ
+  MultiOrder.Certificate.prog : (e : E) → (j : Fin (self.count e)) → Program M (self.width e j)
+  MultiOrder.Certificate.correction : Fin M → Poly M
+constructor:
+  MultiOrder.Certificate.mk {M : ℕ} {E : Type} (count : E → ℕ) (width : (e : E) → Fin (count e) → ℕ)
+    (prog : (e : E) → (j : Fin (count e)) → Program M (width e j)) (correction : Fin M → Poly M) : Certificate M E
+def MultiOrder.Certificate.coeff : {M : ℕ} → {E : Type} → Certificate M E → E → Poly M :=
+fun {M : ℕ} {E : Type} (p : Certificate M E) (e : E) => ∑ j : Fin (p.count e), (p.prog e j).poly
+def MultiOrder.Certificate.Uses : {M : ℕ} → {E : Type} → Certificate M E → Finset (Order M) → Prop :=
+fun {M : ℕ} {E : Type} (p : Certificate M E) (orders : Finset (Order M)) =>
+  ∀ (e : E) (j : Fin (p.count e)), (p.prog e j).pos ∈ orders
+def MultiOrder.Certificate.total : {M : ℕ} → {E : Type} → [Fintype E] → Certificate M E → ℕ :=
+fun {M : ℕ} {E : Type} [Fintype E] (p : Certificate M E) => ∑ e : E, ∑ j : Fin (p.count e), p.width e j
+def MultiOrder.Certificate.IsIPS : {M : ℕ} → {E : Type} → [Fintype E] → Certificate M E → (E → Poly M) → Prop :=
+fun {M : ℕ} {E : Type} [Fintype E] (p : Certificate M E) (f : E → Poly M) =>
+  1 = ∑ e : E, p.coeff e * f e + ∑ i : Fin M, p.correction i * boolAx i
+def MultiOrder.boolAx : {M : ℕ} → Fin M → Poly M :=
+fun {M : ℕ} (i : Fin M) => MvPolynomial.X i ^ 2 - MvPolynomial.X i
+@[reducible] def SemanticD4Core.D4.Panel : ℕ → ℕ → ℕ → Type :=
+fun (n m ℓ : ℕ) => Fin m → Draw n ℓ
+@[reducible] def SemanticD4Core.D4.Draw : ℕ → ℕ → Type :=
+fun (n ℓ : ℕ) => (V : Scope n ℓ) × (↥↑V → Bool)
+@[reducible] def SemanticD4Core.D4.Scope : ℕ → ℕ → Type :=
+fun (n ℓ : ℕ) => ↥(Finset.powersetCard ℓ Finset.univ)
+def SemanticD4Core.D4.clauseOf : {n ℓ : ℕ} → Draw n ℓ → Clause n :=
+fun {n ℓ : ℕ} (z : Draw n ℓ) =>
+  { vars := ↑z.fst, sign := fun (i : Fin n) => if hi : i ∈ ↑z.fst then z.snd ⟨i, hi⟩ else false, taut := false }
+def SemanticD4Core.D4.formula : {n m ℓ : ℕ} → Panel n m ℓ → CNF n m :=
+fun {n m ℓ : ℕ} (z : Panel n m ℓ) (u : Fin m) => clauseOf (z u)
+def SemanticD4Core.D4.chance : {Ω : Type} → [Fintype Ω] → (Ω → Prop) → ℝ :=
+fun {Ω : Type} [Fintype Ω] (P : Ω → Prop) => ↑(Finset.filter P Finset.univ).card / ↑(Fintype.card Ω)
+def SemanticD4Core.D4.Unsat : {n m : ℕ} → CNF n m → Prop :=
+fun {n m : ℕ} (F : CNF n m) => ¬∃ (x : Cube n), ∀ (i : Fin m), falsity (F i) x = 0
+def MultiOrder.Lift.Base.allowed : {n m b : ℕ} → Base n m b → Fin m × Pattern b × Pattern b → Prop :=
+fun {n m b : ℕ} (v : Base n m b) (t : Fin m × Pattern b × Pattern b) =>
+  ∃ (x : Data n b) (y : Data n b), v.compatible t.1 x y ∧ v.pat t.1 x = t.2.1 ∧ v.pat t.1 y = t.2.2
+@[reducible] def MultiOrder.Lift.Base.Cell : {n m b : ℕ} → Base n m b → Type :=
+fun {n m b : ℕ} (v : Base n m b) => { t : Fin m × Pattern b × Pattern b // v.allowed t }
+def MultiOrder.Lift.Base.compatible : {n m b : ℕ} → Base n m b → Fin m → Data n b → Data n b → Prop :=
+fun {n m b : ℕ} (v : Base n m b) (i : Fin m) (x y : Data n b) => ∀ j ∈ (v.F i).vars, eqBits x y j = bad (v.F i) j
+def MultiOrder.Lift.Base.mask : {n m b : ℕ} → (v : Base n m b) → v.Cell → Data n b → Data n b → K :=
+fun {n m b : ℕ} (v : Base n m b) (c : v.Cell) (x y : Data n b) =>
+  Lift.ind (v.pat (↑c).1 x = (↑c).2.1 ∧ v.pat (↑c).1 y = (↑c).2.2)
+def MultiOrder.Lift.Base.q : {n m b : ℕ} → Base n m b → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) => Fintype.card v.Cell
+def MultiOrder.Lift.steps : ℕ → ℕ :=
+fun (b : ℕ) => 3 * b - 1
+def MultiOrder.Lift.Base.g : {n m b : ℕ} → Base n m b → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) => 2 * v.q * steps b
+def MultiOrder.Lift.Base.V : {n m b : ℕ} → Base n m b → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) => 2 * b * n + 4 * v.g
+def MultiOrder.Lift.Base.units : {n m b : ℕ} → Base n m b → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) => 2 * b * n + 2 * v.g
+def MultiOrder.Lift.Base.R : {n m b : ℕ} → Base n m b → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) => 5 * v.g + v.q
+def MultiOrder.Lift.Base.B : {n m b : ℕ} → Base n m b → ℕ → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) (T : ℕ) => v.units * 2 ^ T
+def MultiOrder.Lift.slotsPer : ℕ → ℕ :=
+fun (T : ℕ) => 3 * 2 ^ T
+def MultiOrder.Lift.Base.L : {n m b : ℕ} → Base n m b → ℕ → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) (T : ℕ) => v.B T * slotsPer T
+def MultiOrder.Lift.Base.M : {n m b : ℕ} → Base n m b → ℕ → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) (T : ℕ) => countM v.V (v.L T)
+def MultiOrder.Lift.Base.P : {n m b : ℕ} → Base n m b → ℕ → ℕ :=
+fun {n m b : ℕ} (v : Base n m b) (T : ℕ) => countP v.V v.units v.g v.R (v.B T) (slotsPer T) (v.L T)
+def MultiOrder.Lift.countM : ℕ → ℕ → ℕ :=
+fun (V L : ℕ) => L + V * L + V * (L - 1) + 4 * L * (L - 1)
+def MultiOrder.Lift.countP : ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ :=
+fun (V u g R B S L : ℕ) =>
+  B * S.choose 3 + V * (L.choose 2 + 3 * (L - 1) + 1) + 3 * g * L * (L - S + 1) + u.choose 2 * L * S +
+    (R + 4) * L * (L - 1)
+def MultiOrder.Lift.Base.net : {n m b : ℕ} → (v : Base n m b) → Net (Input n b) v.Gate v.Cell :=
+fun {n m b : ℕ} (v : Base n m b) => { arg := v.arg, ends := v.finalGate, tag := v.tag }
+def MultiOrder.Lift.Net.wire : {D G I : Type} → Net D G I → Edge G I → Bin (Node (D ⊕ G) G) :=
+fun {D G I : Type} (v : Net D G I) (x : Edge G I) =>
+  match x with
+  | Sum.inl (g, j) => ((Sum.inr (g, j), false), Sum.inl (v.target g j).1, (v.target g j).2)
+  | Sum.inr (Sum.inl (g, s)) => ((Sum.inl (v.arg g s).1, !(v.arg g s).2), Sum.inl (Sum.inr g), true)
+  | Sum.inr (Sum.inr c) => ((Sum.inl (Sum.inr (v.ends c false)), true), Sum.inl (Sum.inr (v.ends c true)), true)
+def MultiOrder.Lift.physical : {A G E : Type} →
+  {B S k : ℕ} →
+    [inst : Fintype A] →
+      [inst_1 : Fintype G] → Fin (k + 1) ≃ Grid B S → (E → Bin (Node A G)) → Index A G E B S k → Row (Phys A G B S k) :=
+fun {A G E : Type} {B S k : ℕ} [Fintype A] [Fintype G] (σ : Fin (k + 1) ≃ Grid B S) (w : E → Bin (Node A G)) =>
+  Sum.elim
+    (fun (x : Fin B × Pick (Fin S) 3) =>
+      match x with
+      | (i, p) => tripRow i p)
+    (Sum.elim
+      (fun (x : Node A G × Pick (Grid B S) 2) =>
+        match x with
+        | (a, p) => both (sel a (pairAt p 0)) (sel a (pairAt p 1)))
+      (Sum.elim
+        (fun (x : Node A G × Fin k × Fin 3) =>
+          match x with
+          | (a, j, t) => nextRow σ a j t)
+        (Sum.elim (fun (a : Node A G) => endRow σ a)
+          (Sum.elim
+            (fun (x : G × Pick (Fin 3) 2 × BadPair B S) =>
+              match x with
+              | (g, t, p) => portRow g t p)
+            (Sum.elim
+              (fun (x : Pick (A ⊕ G) 2 × Fin B × Fin S × Fin S) =>
+                match x with
+                | (p, i, j, l) => repRow p i j l)
+              (Sum.elim body fun (x : E × Lift.Dist (Grid B S)) =>
+                match x with
+                | (e, ij) => trigger (w e) ij))))))
+def MultiOrder.Lift.Exact : {I X : Type} →
+  {M P u T : ℕ} → (Slots u T ↪ Fin M) → (Fin P → Row (Fin M)) → (I → X → X → K) → Prop :=
+fun {I X : Type} {M P u T : ℕ} (slot : Slots u T ↪ Fin M) (f : Fin P → Row (Fin M)) (mask : I → X → X → K) =>
+  ∀ (l r : Selection u T),
+    Pool.Size l u 3 →
+      Pool.Size r u 3 →
+        Disjoint l.blocks r.blocks →
+          ∃ (Φ : X → X → Fin M → K) (index : I ↪ Fin P),
+            Respects slot l r Φ ∧
+              (∀ (c : I), evalTable Φ (clausePoly (f (index c))) = mask c) ∧
+                (∀ i ∉ Set.range ⇑index, evalTable Φ (clausePoly (f i)) = 0) ∧
+                  ∀ (x y : X) (j : Fin M), (MvPolynomial.eval (Φ x y)) (boolAx j) = 0
+def MultiOrder.Lift.assign : {A G E : Type} →
+  {B S k : ℕ} →
+    {w : E → Bin (Node A G)} →
+      {p : Node A G → Grid B S} →
+        Fin (k + 1) ≃ Grid B S → Legal p → SimpleWire w → (Node A G → Prop) → Phys A G B S k → Prop :=
+fun {A G E : Type} {B S k : ℕ} {w : E → Bin (Node A G)} {p : Node A G → Grid B S} (σ : Fin (k + 1) ≃ Grid B S)
+    (hp : Legal p) (hw : SimpleWire w) (y : Node A G → Prop) =>
+  Sum.elim (fill p y)
+    (Sum.elim
+      (fun (x : Node A G × Grid B S) =>
+        match x with
+        | (a, i) => p a = i)
+      (Sum.elim
+        (fun (x : Node A G × Fin k) =>
+          match x with
+          | (a, j) => runOr (fun (i : Fin (k + 1)) => p a = σ i) j)
+        fun (d : Lift.Flag B S) => ∃ (e : E), live hp hw e = d))
+structure MultiOrder.Lift.Legal {A G : Type} {B S : ℕ} (p : Node A G → Grid B S) : Prop
+number of parameters: 5
+fields:
+  MultiOrder.Lift.Legal.inj : Function.Injective p
+  MultiOrder.Lift.Legal.block : ∀ (x y : Node A G), (p x).1 = (p y).1 ↔ owner x = owner y
+constructor:
+  MultiOrder.Lift.Legal.mk {A G : Type} {B S : ℕ} {p : Node A G → Grid B S} (inj : Function.Injective p)
+    (block : ∀ (x y : Node A G), (p x).1 = (p y).1 ↔ owner x = owner y) : Legal p
+def MultiOrder.Lift.Local : {A G X : Type} → (A ⊕ G → Bool) → (X → X → Node A G → Prop) → Prop :=
+fun {A G X : Type} (side : A ⊕ G → Bool) (Y : X → X → Node A G → Prop) =>
+  ∀ (a : Node A G) (x y x' y' : X), (if side (owner a) = true then y = y' else x = x') → (Y x y a ↔ Y x' y' a)
+def MultiOrder.Respects : {M : ℕ} →
+  {X Y : Type} → {b r : ℕ} → (Fin b × Fin r ↪ Fin M) → Pool b r → Pool b r → (X → Y → Fin M → K) → Prop :=
+fun {M : ℕ} {X Y : Type} {b r : ℕ} (slot : Fin b × Fin r ↪ Fin M) (p q : Pool b r) (Φ : X → Y → Fin M → K) =>
+  (∀ (i : Fin M), (¬∃ (z : Fin b × Fin r), p.Own z ∧ slot z = i) → ∀ (y : Y) (x x' : X), Φ x y i = Φ x' y i) ∧
+    ∀ (i : Fin M), (¬∃ (z : Fin b × Fin r), q.Own z ∧ slot z = i) → ∀ (x : X) (y y' : Y), Φ x y i = Φ x y' i
+def MultiOrder.Realizes : {n m u T M : ℕ} →
+  {E : Type} → (A : Type) → [DecidableEq A] → CNF n m → (Slots u T ↪ Fin M) → (E → Poly M) → Prop :=
+fun {n m u T M : ℕ} {E : Type} (A : Type) [DecidableEq A] (F : CNF n m) (slot : Slots u T ↪ Fin M) (f : E → Poly M) =>
+  ∀ (p q : Selection u T),
+    Pool.Size p u 3 →
+      Pool.Size q u 3 →
+        Disjoint p.blocks q.blocks →
+          ∃ (Φ : Word n A → Word n A → Fin M → K), Respects slot p q Φ ∧ ∀ (e : E), CellOrZero F (evalTable Φ (f e))
+def MultiOrder.PlacementBound : {n m : ℕ} → ℕ → CNF n m → Prop :=
+fun {n m : ℕ} (b : ℕ) (F : CNF n m) =>
+  ∀ (u T M P : ℕ),
+    0 < u →
+      0 < T →
+        ∀ (slot : Slots u T ↪ Fin M) (f : Fin P → Poly M),
+          Realizes (Fin (2 ^ b)) F slot f →
+            ∀ (orders : Finset (Order M)),
+              orders.card ≤ T → ∀ (p : Certificate M (Fin P)), p.Uses orders → p.IsIPS f → 2 ^ n ≤ p.total
+MultiOrder.dual_poly_degree_drop {n m s k : ℕ} {c : ℝ} {F : CNF n m} (he : Expands F s c) (hk : k + 1 ≤ D c s)
+  (hn : 0 < n) (hw : WidthLe F k) (ordinary : ∀ (i : Fin m), (F i).taut = false) :
+  have h : BoolFn n := dual (functional F s k);
+  ∑ x : Cube n, h x = 1 ∧
+    h ∈ degLe n n ∧
+      h ∉ degLe n (n - 1) ∧
+        ∀ (i : Fin m),
+          (pull (F i).vars (bad (F i))) h ∈ degLe n (n - k - 1) ∧
+            smallRep (F i).varsᶜ (n - k - 1) ((pull (F i).vars (bad (F i))) h)
+MultiOrder.eq_mask_ranks {n : ℕ} {A : Type} [DecidableEq A] [Fintype A] (o : A) {k ℓ : ℕ} (h : BoolFn n)
+  (hs : ∑ z : Cube n, h z = 1) (S : Vars n) (hS : Finset.card S = ℓ) (b : Cube n)
+  (hr : smallRep Sᶜ (n - k - 1) ((pull S b) h)) :
+  (Fintype.card A - 1) ^ n ≤ rk (eqMatrix A h) ∧
+    ∀ (u v : Word n A),
+      (∀ j ∈ S, eqBits u v j = b j) → rk (eqMatrix A h * cell S u v) ≤ 2 ^ (n - ℓ) * Fintype.card A ^ (n - k - 1)
+MultiOrder.block_medians {u T M : ℕ} (hu : 0 < u) (hT : 0 < T) (slot : Fin (u * 2 ^ T) × Fin (3 * 2 ^ T) ↪ Fin M)
+  (orders : Finset (Equiv.Perm (Fin M))) (ht : orders.card ≤ T) :
+  ∃ (x : Pool (u * 2 ^ T) (3 * 2 ^ T)) (y : Pool (u * 2 ^ T) (3 * 2 ^ T)),
+    x.Size u 3 ∧ y.Size u 3 ∧ Disjoint x.blocks y.blocks ∧ ∀ π ∈ orders, Pool.Separated (position slot π) x y
+MultiOrder.roabp_transfer {M w : ℕ} {X Y : Type} [Fintype X] [Nonempty X] [Nonempty Y] (p : Program M w)
+  {Φ : X → Y → Fin M → K} (h : LocalCut p.pos Φ) : rk (p.table Φ) ≤ w ∧ ∀ (H : X → Y → K), rk (p.table Φ * H) ≤ w * rk H
+MultiOrder.finite_multiorder_bridge {n m s k u T M : ℕ} {c : ℝ} {A E : Type} [DecidableEq A] [Fintype A] [Fintype E]
+  (o : A) {F : CNF n m} (he : Expands F s c) (hk : k + 1 ≤ D c s) (hn : 0 < n) (hw : 3 ≤ k)
+  (h3 : ∀ (i : Fin m), Finset.card (F i).vars = 3) (ha : ∀ (i : Fin m), (F i).taut = false) (hu : 0 < u) (ht : 0 < T)
+  {slot : Slots u T ↪ Fin M} {f : E → Poly M} (lift : Realizes A F slot f) (orders : Finset (Order M))
+  (small : orders.card ≤ T) (p : Certificate M E) (uses : p.Uses orders) (ips : p.IsIPS f) :
+  (Fintype.card A - 1) ^ n ≤ p.total * (2 ^ (n - 3) * Fintype.card A ^ (n - k - 1))
+MultiOrder.Lift.exact_pinning {A G E : Type} {B S k : ℕ} {w : E → Bin (Node A G)} {p : Node A G → Grid B S}
+  (σ : Fin (k + 1) ≃ Grid B S) (hp : Legal p) (hw : SimpleWire w) [Fintype A] [Fintype G] :
+  (∀ (e : E) (y : Node A G → Prop), hits (assign σ hp hw y) (physical σ w (bodyIndex (live hp hw e))) ↔ hit2 y (w e)) ∧
+    ∀ (i : Index A G E B S k),
+      (∀ (y : Node A G → Prop), (∀ (g : G), triple y g) → hits (assign σ hp hw y) (physical σ w i)) ∨
+        ∃ (e : E), i = bodyIndex (live hp hw e)
+MultiOrder.random_placement_bound {α : ℝ} (ha : Real.log 2 / Real.log (8 / 7) < α) :
+  ∃ (b : ℕ),
+    1 ≤ b ∧
+      Filter.Tendsto
+        (fun (n : ℕ) => chance fun (z : Panel n ⌊α * ↑n⌋₊ 3) => Unsat (formula z) ∧ PlacementBound b (formula z))
+        Filter.atTop (nhds 1)
+MultiOrder.Lift.Base.virtual_unsat {n m b : ℕ} (v : Base n m b) (hu : Unsat v.F) :
+  ¬∃ (y : Node v.Single v.Gate → Prop), (∀ (g : v.Gate), triple y g) ∧ ∀ (e : Edge v.Gate v.Cell), hit2 y (v.net.wire e)
+MultiOrder.Lift.size_bounds {n b : ℕ} {C α : ℝ} (v : Base n ⌊α * ↑n⌋₊ b) (hn : 0 < n) (hc : 0 < C) :
+  have T : ℕ := budget C b n;
+  ↑n ^ (4 * C + 2) / 16 ≤ ↑(v.M T) ∧ ↑(v.M T) ≤ K₁ α C b * ↑n ^ (4 * C + 2) ∧ ↑(v.P T) ≤ K₂ α C b * ↑n ^ (4 * C + 3)
+MultiOrder.Lift.all_lists {n m b T : ℕ} (v : Base n m b) (hn : 0 < n) (hp : PlacementBound b v.F)
+  (orders : List (Order (v.M T))) (ht : orders.length ≤ T) (p : Certificate (v.M T) (Fin (v.P T)))
+  (hu : p.Uses orders.toFinset) (hi : p.IsIPS (clausePoly ∘ v.cnf T hn)) : 2 ^ n ≤ p.total
+MultiOrder.Lift.empty_orders {M P : ℕ} {p : Certificate M (Fin P)} {f : Fin P → Poly M} (hu : p.Uses ∅)
+  (hp : p.IsIPS f) : False
+MultiOrder.Lift.outcome_of_bound {α C : ℝ} {n b : ℕ} (hb : 1 ≤ b) (hc : 0 < C) (hn : 0 < n) (z : Panel n ⌊α * ↑n⌋₊ 3)
+  (hu : Unsat (formula z)) (hp : PlacementBound b (formula z)) :
+  Outcome (formula z) C b 1 (K₁ α C b) (K₂ α C b) (K₁ α C b ^ (1 / (4 * C + 2)))⁻¹
